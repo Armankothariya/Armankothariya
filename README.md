@@ -4,7 +4,6 @@
 
 **AI/ML · Brain–Computer Interfaces · Multimodal Systems**
 
-B.Tech Information Technology · CHARUSAT · Class of 2027
 
 <br>
 
